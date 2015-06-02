@@ -1,0 +1,1 @@
+The game is an endless runner game that features a runner, randomly generated obstacles and stages. The control is very simple, hold the screen to jump and hold it longer for a bigger jump. 
