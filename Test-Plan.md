@@ -7,3 +7,5 @@
 *    Test the min distance function run properly. 
 
 *    Test the obstacles and runner relationship is calculated properly (by jumping at various distance and location). 
+
+*    Test if the girl's jump makes sense.  
