@@ -1,4 +1,4 @@
-*Test if it actually work on the phone. 
+## *Test if it actually work on the phone. 
 *Test the control run properly. 
 *Test the image and the object is at the same position. 
 *Test the min distance function run properly. 
