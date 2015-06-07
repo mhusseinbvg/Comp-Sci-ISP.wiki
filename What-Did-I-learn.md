@@ -1,0 +1,1 @@
+I learned how to set-up, open and use phonegap. I also learned the process of finding the directory in the command prompt and add platform to it. I also learned a bit about canvas and how to animate the character, background and the stage. 
